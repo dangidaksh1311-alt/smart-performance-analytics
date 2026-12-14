@@ -1,0 +1,6 @@
+target/
+data/users.csv
+data/student_feedback.csv
+data/teacher_remarks.csv
+.vscode/
+*.class
